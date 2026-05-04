@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EuroShop LinkedIn Texts</title>
+<style>
+  body{
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background:#007ac9;
+    margin:0;
+    padding:24px;
+    color:#111;
+  }
+  .container{
+    max-width:1100px;
+    margin:0 auto;
+  }
+  h1{
+    margin:0 0 14px 0;
+    color:#fff;
+    font-size:22px;
+    font-weight:700;
+  }
+  .hint{
+    color:rgba(255,255,255,.9);
+    margin:0 0 22px 0;
+    font-size:14px;
+    line-height:1.4;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:16px;
+    margin-bottom:18px;
+  }
+  @media (max-width: 900px){
+    .grid{ grid-template-columns: 1fr; }
+  }
+  .card{
+    background:#fff;
+    border-radius:14px;
+    padding:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+  }
+  .meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+    gap:10px;
+  }
+  .badge{
+    font-size:12px;
+    padding:4px 10px;
+    border-radius:999px;
+    background:#f2f4f7;
+  }
+  .lang{
+    font-weight:700;
+    font-size:13px;
+    opacity:.8;
+  }
+  .text{
+    white-space:pre-wrap;
+    font-size:14px;
+    line-height:1.5;
+    margin:0 0 14px 0;
+  }
+  .actions{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  button{
+    padding:9px 14px;
+    border-radius:8px;
+    border:1px solid #d0d5dd;
+    background:#f2f2f2;
+    cursor:pointer;
+    font-size:14px;
+  }
+  button:hover{ opacity:.9; }
+  .linkedin{
+    background:#0077b5;
+    color:#fff;
+    border-color:#0077b5;
+  }
+  .small{
+    font-size:12px;
+    color:#667085;
+    margin-top:10px;
+    line-height:1.35;
+  }
+  .section-title{
+    color:#fff;
+    font-weight:800;
+    margin:22px 0 10px;
+    font-size:16px;
+  }
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>EuroShop – LinkedIn Post Templates</h1>
+    <p class="hint">
+      Choose a version, then click <b>Copy</b> or <b>To LinkedIn</b>.  
+      Tip: On mobile, LinkedIn may open without prefilled text—if that happens, use <b>Copy</b> and paste into the LinkedIn app.
+    </p>
+
+    <!-- VERSION 1 -->
+    <div class="section-title">Version 1 </div>
+    <div class="grid">
+
+      <!-- EN -->
+      <div class="card" data-target="v1-en">
+        <div class="meta">
+          <span class="badge">Version 1</span>
+          <span class="lang">EN</span>
+        </div>
+
+        <div id="v1-en" class="text">
+Currently at EuroShop and taking in the incredible energy across the halls.
+
+Stopped by the SATO Europe booth, where they’re running a fun photo activation under the motto #PrintAndSmile – always great to see how even small interactions can create memorable moments at large-scale trade shows.
+
+Looking forward to exploring more innovations and conversations throughout the day.
+
+If you’re here as well, let’s connect.
+
+#EuroShop #SatoEurope #PrintAndSmile
+        </div>
+
+        <div class="actions">
+          <button class="copy-btn">📋 Copy</button>
+          <button class="linkedin-btn linkedin">To LinkedIn</button>
+        </div>
+        <div class="small"></div>
+      </div>
+
+      <!-- DE -->
+      <div class="card" data-target="v1-de">
+        <div class="meta">
+          <span class="badge">Version 1</span>
+          <span class="lang">DE</span>
+        </div>
+
+        <div id="v1-de" class="text">
+Gerade bin ich auf der EuroShop unterwegs und sammle spannende Eindrücke aus den Messehallen.
+
+Ich war auch am Stand von SATO Europe, wo unter dem Motto #PrintAndSmile eine schöne Fotoaktion läuft – immer wieder spannend zu sehen, wie selbst kleine Interaktionen auf großen Messen für besondere Momente sorgen können.
+
+Ich bin gespannt, welche Innovationen, Technologien und Gespräche der Tag noch bereithält.
+
+Wenn Sie ebenfalls vor Ort sind, lassen Sie uns gerne vernetzen.
+
+#EuroShop #RetailInnovation #SatoEurope #PrintAndSmile
+        </div>
+
+        <div class="actions">
+          <button class="copy-btn">📋 Kopieren</button>
+          <button class="linkedin-btn linkedin">To LinkedIn</button>
+        </div>
+        <div class="small"></div>
+      </div>
+    </div>
+
+    <!-- VERSION 2 -->
+    <div class="section-title">Version 2</div>
+    <div class="grid">
+
+      <!-- EN -->
+      <div class="card" data-target="v2-en">
+        <div class="meta">
+          <span class="badge">Version 2</span>
+          <span class="lang">EN</span>
+        </div>
+
+        <div id="v2-en" class="text">
+Exploring the latest retail and identification technologies at EuroShop today.
+
+Stopped by SATO Europe to see how labeling, data integration and connected workflows are evolving across retail and the supply chain. It’s impressive to see how digital product information and smart print solutions are increasingly designed end-to-end.
+
+And yes – there’s also a great interactive moment under the motto #PrintAndSmile.
+
+Looking forward to more insights and discussions throughout the show.
+
+#EuroShop #RetailTechnology #DigitalTransformation #SatoEurope #PrintAndSmile
+        </div>
+
+        <div class="actions">
+          <button class="copy-btn">📋 Copy</button>
+          <button class="linkedin-btn linkedin">To LinkedIn</button>
+        </div>
+      </div>
+
+      <!-- DE -->
+      <div class="card" data-target="v2-de">
+        <div class="meta">
+          <span class="badge">Version 2</span>
+          <span class="lang">DE</span>
+        </div>
+
+        <div id="v2-de" class="text">
+Heute bin ich auf der EuroShop unterwegs und sammle spannende Einblicke in aktuellen Retail- und Identifikationstechnologien.
+
+Am Stand von SATO Europe ging es um integrierte Kennzeichnungslösungen, Datenvernetzung und durchgängige Prozesse entlang der Supply Chain. Besonders interessant zu sehen, wie digitale Produktinformationen und Print-Prozesse zunehmend End-to-End gedacht werden.
+
+Und unter dem Motto #PrintAndSmile gibt es auch einen interaktiven Moment am Stand.
+
+Ich bin gespannt auf weitere Impulse im Laufe des Tages.
+
+#EuroShop #RetailTechnology #DigitalTransformation #SatoEurope #PrintAndSmile
+        </div>
+
+        <div class="actions">
+          <button class="copy-btn">📋 Kopieren</button>
+          <button class="linkedin-btn linkedin">To LinkedIn</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VERSION 3 (placeholders, you can replace) -->
+    <div class="section-title">Version 3</div>
+    <div class="grid">
+
+      <!-- EN -->
+      <div class="card" data-target="v3-en">
+        <div class="meta">
+          <span class="badge">Version 3</span>
+          <span class="lang">EN</span>
+        </div>
+
+        <div id="v3-en" class="text">
+One of the highlights of EuroShop is always the exchange of ideas.
+
+Stopped by SATO Europe today and had some inspiring conversations about how retail environments are evolving – from smarter labeling to better customer experiences. Trade shows like this remind me how important collaboration and fresh perspectives are.
+
+Great atmosphere at the booth, especially with the #PrintAndSmile activation.
+
+Looking forward to connecting with more people over the next few days.
+
+#EuroShop #RetailCommunity #satoeurope #PrintAndSmile
+        </div>
+
+        <div class="actions">
+          <button class="copy-btn">📋 Copy</button>
+          <button class="linkedin-btn linkedin">To LinkedIn</button>
+        </div>
+      </div>
+
+      <!-- DE -->
+      <div class="card" data-target="v3-de">
+        <div class="meta">
+          <span class="badge">Version 3</span>
+          <span class="lang">DE</span>
+        </div>
+
+        <div id="v3-de" class="text">
+Eines der schönsten Dinge an der EuroShop ist für mich der Austausch mit Menschen aus ganz unterschiedlichen Bereichen.
+
+Heute auch am Stand von SATO Europe vorbeigeschaut und spannende Gespräche über die Weiterentwicklung von Handelsprozessen, Kennzeichnung und Kundenerlebnissen geführt. Genau dafür sind Messen wie diese da: neue Perspektiven und frische Impulse.
+
+Die #PrintAndSmile Aktion sorgt zusätzlich für eine tolle Stimmung am Stand.
+
+Ich freue mich auf weitere Begegnungen in den kommenden Tagen.
+
+#EuroShop #RetailCommunity #satoeurope #PrintAndSmile
+        </div>
+
+        <div class="actions">
+          <button class="copy-btn">📋 Kopieren</button>
+          <button class="linkedin-btn linkedin">To LinkedIn</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+<script>
+  // Copy helper with fallback
+  async function copyText(text){
+    if (navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(text);
+    }
+    // fallback
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    ta.style.top = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("click", async (e) => {
+    const card = e.target.closest(".card");
+    if (!card) return;
+
+    const targetId = card.getAttribute("data-target");
+    const textEl = document.getElementById(targetId);
+    if (!textEl) return;
+
+    const text = textEl.innerText.trim();
+
+    // COPY
+    if (e.target.closest(".copy-btn")){
+      const btn = e.target.closest(".copy-btn");
+      const original = btn.innerText;
+
+      try{
+        await copyText(text);
+        btn.innerText = "✓ Copied!";
+        if (original.toLowerCase().includes("kop")) btn.innerText = "✓ Kopiert!";
+      }catch(err){
+        btn.innerText = "Copy failed";
+        if (original.toLowerCase().includes("kop")) btn.innerText = "Kopieren fehlgeschlagen";
+      }
+
+      setTimeout(() => { btn.innerText = original; }, 2000);
+      return;
+    }
+
+    // LINKEDIN
+    if (e.target.closest(".linkedin-btn")){
+      const shareUrl = "https://www.linkedin.com/feed/?shareActive=true&text=" + encodeURIComponent(text);
+      window.open(shareUrl, "_blank");
+      return;
+    }
+  });
+</script>
+
+</body>
+</html>
